@@ -1,0 +1,10 @@
+services:
+  api_tests:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ./:/Remain
+    command: /bin/sh -c "pytest -sv --alluredir=allure-results"
+    working_dir: /Budget_api
+

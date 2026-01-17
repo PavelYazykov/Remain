@@ -4,28 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="adddf1fc-249a-4d9b-9086-7411ddefef7d" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/Remain_Budg.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/methods/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/methods/auth_methods.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Auth/methods/payloads.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Moneybox/methods/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Moneybox/methods/moneybox_methods.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Moneybox/methods/payloads.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Moneybox/tests/Post_moneybox/test_common_check.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Moneybox/tests/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/common_methods/auth.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/common_methods/checking.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/common_methods/http_methods.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/common_methods/variables.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/conftest.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+    <list default="true" id="adddf1fc-249a-4d9b-9086-7411ddefef7d" name="Changes" comment="Initial">
+      <change afterPath="$PROJECT_DIR$/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -44,17 +26,17 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Python tests.Python tests for test_common_check.TestPostMoneyboxCommon.test_01.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.Python tests in tests.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/Pavel/PycharmProjects/Remain_Budg&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python tests.Python tests for test_common_check.TestPostMoneyboxCommon.test_01.executor": "Run",
+    "Python tests.Python tests in tests.executor": "Run",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/Pavel/PycharmProjects/Remain_Budg"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\Pavel\PycharmProjects\Remain_Budg" />
@@ -115,6 +97,19 @@
       <option name="presentableId" value="Default" />
       <updated>1768638094061</updated>
     </task>
+    <task id="LOCAL-00001" summary="Initial">
+      <option name="closed" value="true" />
+      <created>1768649958086</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1768649958086</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial" />
+    <option name="LAST_COMMIT_MESSAGE" value="Initial" />
   </component>
 </project>
