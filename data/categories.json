@@ -1,0 +1,111 @@
+{
+  "uid" : "4b4757e66a1912dae1a509f688f20b0f",
+  "children" : [ {
+    "name" : "Test defects",
+    "children" : [ {
+      "name" : "requests.exceptions.ConnectionError: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /auth/jwt/login?device_id=11111 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f72df08ae70>: Failed to establish a new connection: [Errno 111] Connection refused'))",
+      "children" : [ {
+        "name" : "test_01",
+        "uid" : "8d814a729c9e70e7",
+        "parentUid" : "873df2289d0bb6fc7a89d42937b9896f",
+        "status" : "broken",
+        "time" : {
+          "start" : 1768651978111,
+          "stop" : 1768651978111,
+          "duration" : 0
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "873df2289d0bb6fc7a89d42937b9896f"
+    }, {
+      "name" : "requests.exceptions.ConnectionError: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /auth/jwt/login?device_id=11111 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f72de3f5130>: Failed to establish a new connection: [Errno 111] Connection refused'))",
+      "children" : [ {
+        "name" : "test_02",
+        "uid" : "43df8555b69d03ea",
+        "parentUid" : "1181b054bb3b9638f7ab38db588ecf2e",
+        "status" : "broken",
+        "time" : {
+          "start" : 1768651978304,
+          "stop" : 1768651978304,
+          "duration" : 0
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "1181b054bb3b9638f7ab38db588ecf2e"
+    }, {
+      "name" : "requests.exceptions.ConnectionError: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/v1/moneybox/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f72ddafa660>: Failed to establish a new connection: [Errno 111] Connection refused'))",
+      "children" : [ {
+        "name" : "test_03",
+        "uid" : "93f9467b5f9d16b5",
+        "parentUid" : "dce8c048003a9bb1e7946263129db838",
+        "status" : "broken",
+        "time" : {
+          "start" : 1768651978392,
+          "stop" : 1768651978394,
+          "duration" : 2
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "dce8c048003a9bb1e7946263129db838"
+    }, {
+      "name" : "requests.exceptions.ConnectionError: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /auth/jwt/login?device_id=11111 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f72ddab6600>: Failed to establish a new connection: [Errno 111] Connection refused'))",
+      "children" : [ {
+        "name" : "test_04",
+        "uid" : "c84ec850b46c4b4e",
+        "parentUid" : "0f7c32468c3348af26b69bebd7624508",
+        "status" : "broken",
+        "time" : {
+          "start" : 1768651978483,
+          "stop" : 1768651978483,
+          "duration" : 0
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "0f7c32468c3348af26b69bebd7624508"
+    }, {
+      "name" : "requests.exceptions.ConnectionError: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /auth/jwt/login?device_id=11111 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f72ddb09670>: Failed to establish a new connection: [Errno 111] Connection refused'))",
+      "children" : [ {
+        "name" : "test_05",
+        "uid" : "b4a243b72a8d71dc",
+        "parentUid" : "92afa0ebb91e2929995ad39bac9ff172",
+        "status" : "broken",
+        "time" : {
+          "start" : 1768651978574,
+          "stop" : 1768651978574,
+          "duration" : 0
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "92afa0ebb91e2929995ad39bac9ff172"
+    }, {
+      "name" : "requests.exceptions.ConnectionError: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /auth/jwt/login?device_id=11111 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f72ddafa1b0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
+      "children" : [ {
+        "name" : "test_06",
+        "uid" : "9e9630cc79ba8e61",
+        "parentUid" : "ce9c0496ad2cc67731139114b9a5beda",
+        "status" : "broken",
+        "time" : {
+          "start" : 1768651978662,
+          "stop" : 1768651978662,
+          "duration" : 0
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "ce9c0496ad2cc67731139114b9a5beda"
+    } ],
+    "uid" : "bdbf199525818fae7a8651db9eafe741"
+  } ],
+  "name" : "categories"
+}

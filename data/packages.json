@@ -1,0 +1,87 @@
+{
+  "uid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+  "children" : [ {
+    "name" : "Moneybox.tests.Post_moneybox.test_common_check",
+    "children" : [ {
+      "name" : "test_01",
+      "uid" : "8d814a729c9e70e7",
+      "parentUid" : "f2896bc5f8ebc695fff957c23bc17fb9",
+      "status" : "broken",
+      "time" : {
+        "start" : 1768651978111,
+        "stop" : 1768651978111,
+        "duration" : 0
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    }, {
+      "name" : "test_02",
+      "uid" : "43df8555b69d03ea",
+      "parentUid" : "f2896bc5f8ebc695fff957c23bc17fb9",
+      "status" : "broken",
+      "time" : {
+        "start" : 1768651978304,
+        "stop" : 1768651978304,
+        "duration" : 0
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    }, {
+      "name" : "test_03",
+      "uid" : "93f9467b5f9d16b5",
+      "parentUid" : "f2896bc5f8ebc695fff957c23bc17fb9",
+      "status" : "broken",
+      "time" : {
+        "start" : 1768651978392,
+        "stop" : 1768651978394,
+        "duration" : 2
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    }, {
+      "name" : "test_04",
+      "uid" : "c84ec850b46c4b4e",
+      "parentUid" : "f2896bc5f8ebc695fff957c23bc17fb9",
+      "status" : "broken",
+      "time" : {
+        "start" : 1768651978483,
+        "stop" : 1768651978483,
+        "duration" : 0
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    }, {
+      "name" : "test_05",
+      "uid" : "b4a243b72a8d71dc",
+      "parentUid" : "f2896bc5f8ebc695fff957c23bc17fb9",
+      "status" : "broken",
+      "time" : {
+        "start" : 1768651978574,
+        "stop" : 1768651978574,
+        "duration" : 0
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    }, {
+      "name" : "test_06",
+      "uid" : "9e9630cc79ba8e61",
+      "parentUid" : "f2896bc5f8ebc695fff957c23bc17fb9",
+      "status" : "broken",
+      "time" : {
+        "start" : 1768651978662,
+        "stop" : 1768651978662,
+        "duration" : 0
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    } ],
+    "uid" : "Moneybox.tests.Post_moneybox.test_common_check"
+  } ],
+  "name" : "packages"
+}

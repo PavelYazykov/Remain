@@ -1,0 +1,7 @@
+"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
+"broken","Sat Jan 17 12:12:58 GMT 2026","Sat Jan 17 12:12:58 GMT 2026","0","Moneybox.tests.Post_moneybox","test_common_check","TestPostMoneyboxCommon","","","test_01","Создание новой копилки с валидными значениями (авторизованный пользователь)"
+"broken","Sat Jan 17 12:12:58 GMT 2026","Sat Jan 17 12:12:58 GMT 2026","0","Moneybox.tests.Post_moneybox","test_common_check","TestPostMoneyboxCommon","","","test_06","Изменение цели в просроченной копилке"
+"broken","Sat Jan 17 12:12:58 GMT 2026","Sat Jan 17 12:12:58 GMT 2026","2","Moneybox.tests.Post_moneybox","test_common_check","TestPostMoneyboxCommon","","","test_03","Создание новой копилки с валидными значениями (неавторизованный пользователь)"
+"broken","Sat Jan 17 12:12:58 GMT 2026","Sat Jan 17 12:12:58 GMT 2026","0","Moneybox.tests.Post_moneybox","test_common_check","TestPostMoneyboxCommon","","","test_02","Создание новой копилки со значением goal меньше amount"
+"broken","Sat Jan 17 12:12:58 GMT 2026","Sat Jan 17 12:12:58 GMT 2026","0","Moneybox.tests.Post_moneybox","test_common_check","TestPostMoneyboxCommon","","","test_05","Создание новой копилки с валидными значениями (авторизованный пользователь)"
+"broken","Sat Jan 17 12:12:58 GMT 2026","Sat Jan 17 12:12:58 GMT 2026","0","Moneybox.tests.Post_moneybox","test_common_check","TestPostMoneyboxCommon","","","test_04","Создание новой копилки без body"

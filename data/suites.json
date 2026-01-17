@@ -1,0 +1,95 @@
+{
+  "uid" : "98d3104e051c652961429bf95fa0b5d6",
+  "children" : [ {
+    "name" : "Moneybox.tests.Post_moneybox",
+    "children" : [ {
+      "name" : "test_common_check",
+      "children" : [ {
+        "name" : "TestPostMoneyboxCommon",
+        "children" : [ {
+          "name" : "test_01",
+          "uid" : "8d814a729c9e70e7",
+          "parentUid" : "b29d5d71f4131d5fb7fb864da885fba5",
+          "status" : "broken",
+          "time" : {
+            "start" : 1768651978111,
+            "stop" : 1768651978111,
+            "duration" : 0
+          },
+          "flaky" : false,
+          "newFailed" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "test_02",
+          "uid" : "43df8555b69d03ea",
+          "parentUid" : "b29d5d71f4131d5fb7fb864da885fba5",
+          "status" : "broken",
+          "time" : {
+            "start" : 1768651978304,
+            "stop" : 1768651978304,
+            "duration" : 0
+          },
+          "flaky" : false,
+          "newFailed" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "test_03",
+          "uid" : "93f9467b5f9d16b5",
+          "parentUid" : "b29d5d71f4131d5fb7fb864da885fba5",
+          "status" : "broken",
+          "time" : {
+            "start" : 1768651978392,
+            "stop" : 1768651978394,
+            "duration" : 2
+          },
+          "flaky" : false,
+          "newFailed" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "test_04",
+          "uid" : "c84ec850b46c4b4e",
+          "parentUid" : "b29d5d71f4131d5fb7fb864da885fba5",
+          "status" : "broken",
+          "time" : {
+            "start" : 1768651978483,
+            "stop" : 1768651978483,
+            "duration" : 0
+          },
+          "flaky" : false,
+          "newFailed" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "test_05",
+          "uid" : "b4a243b72a8d71dc",
+          "parentUid" : "b29d5d71f4131d5fb7fb864da885fba5",
+          "status" : "broken",
+          "time" : {
+            "start" : 1768651978574,
+            "stop" : 1768651978574,
+            "duration" : 0
+          },
+          "flaky" : false,
+          "newFailed" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "test_06",
+          "uid" : "9e9630cc79ba8e61",
+          "parentUid" : "b29d5d71f4131d5fb7fb864da885fba5",
+          "status" : "broken",
+          "time" : {
+            "start" : 1768651978662,
+            "stop" : 1768651978662,
+            "duration" : 0
+          },
+          "flaky" : false,
+          "newFailed" : false,
+          "parameters" : [ ]
+        } ],
+        "uid" : "b29d5d71f4131d5fb7fb864da885fba5"
+      } ],
+      "uid" : "ea702792bf5b6329bdd7b621860cf723"
+    } ],
+    "uid" : "448e2d5e1ceda4cd50bfda32c550a488"
+  } ],
+  "name" : "suites"
+}

@@ -1,0 +1,87 @@
+{
+  "uid" : "b1a8273437954620fa374b796ffaacdd",
+  "children" : [ {
+    "name" : "Post_moneybox /api/v1/moneybox/ Создание копилок общие проверки",
+    "children" : [ {
+      "name" : "test_01",
+      "uid" : "8d814a729c9e70e7",
+      "parentUid" : "e087e06458382b92468a5bc7740f5d76",
+      "status" : "broken",
+      "time" : {
+        "start" : 1768651978111,
+        "stop" : 1768651978111,
+        "duration" : 0
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    }, {
+      "name" : "test_02",
+      "uid" : "43df8555b69d03ea",
+      "parentUid" : "e087e06458382b92468a5bc7740f5d76",
+      "status" : "broken",
+      "time" : {
+        "start" : 1768651978304,
+        "stop" : 1768651978304,
+        "duration" : 0
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    }, {
+      "name" : "test_03",
+      "uid" : "93f9467b5f9d16b5",
+      "parentUid" : "e087e06458382b92468a5bc7740f5d76",
+      "status" : "broken",
+      "time" : {
+        "start" : 1768651978392,
+        "stop" : 1768651978394,
+        "duration" : 2
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    }, {
+      "name" : "test_04",
+      "uid" : "c84ec850b46c4b4e",
+      "parentUid" : "e087e06458382b92468a5bc7740f5d76",
+      "status" : "broken",
+      "time" : {
+        "start" : 1768651978483,
+        "stop" : 1768651978483,
+        "duration" : 0
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    }, {
+      "name" : "test_05",
+      "uid" : "b4a243b72a8d71dc",
+      "parentUid" : "e087e06458382b92468a5bc7740f5d76",
+      "status" : "broken",
+      "time" : {
+        "start" : 1768651978574,
+        "stop" : 1768651978574,
+        "duration" : 0
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    }, {
+      "name" : "test_06",
+      "uid" : "9e9630cc79ba8e61",
+      "parentUid" : "e087e06458382b92468a5bc7740f5d76",
+      "status" : "broken",
+      "time" : {
+        "start" : 1768651978662,
+        "stop" : 1768651978662,
+        "duration" : 0
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    } ],
+    "uid" : "e087e06458382b92468a5bc7740f5d76"
+  } ],
+  "name" : "behaviors"
+}
