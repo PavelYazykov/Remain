@@ -4,7 +4,7 @@ services:
       context: .
       dockerfile: Dockerfile
     volumes:
-      - ./:/Remain
+      - ./:/Remain_Budg
     command: /bin/sh -c "pytest -sv --alluredir=allure-results"
-    working_dir: /Budget_api
+    working_dir: /Remain_Budg
 

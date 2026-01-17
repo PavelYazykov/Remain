@@ -19,10 +19,10 @@ RUN apk update && \
     ln -s /opt/allure-2.13.8/bin/allure /usr/bin/allure && \
     rm allure-2.13.8.tgz
 
-WORKDIR /Budget_api
+WORKDIR /Remain_Budg
 
 # Copy the dependencies file to the working directory
-COPY ./requirements.txt /Budget_api
+COPY ./requirements.txt /Remain_Budg
 
 # Install Python dependencies
 RUN pip install -r requirements.txt
